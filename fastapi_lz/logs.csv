@@ -1,0 +1,40 @@
+time,level,event,username,session_id,extra
+2025-11-14 22:31:38,INFO,Открыта страница входа,-,-,-
+2025-11-14 22:33:50,INFO,Успешный вход,admin,a4179e22-f654-43b1-ba8c-6cb8431c0a2d,role=admin
+2025-11-14 22:33:50,INFO,Открыта страница приветствия,admin,a4179e22-f654-43b1-ba8c-6cb8431c0a2d,role=admin
+2025-11-14 22:33:50,ERROR,Страница не найдена,admin,a4179e22-f654-43b1-ba8c-6cb8431c0a2d,role=admin url=https://127.0.0.1/static/main.css
+2025-11-14 22:33:50,ERROR,Страница не найдена,admin,a4179e22-f654-43b1-ba8c-6cb8431c0a2d,role=admin url=https://127.0.0.1/welcome/nan
+2025-11-14 22:33:52,INFO,Открыта главная страница,admin,a4179e22-f654-43b1-ba8c-6cb8431c0a2d,role=admin
+2025-11-14 22:33:52,ERROR,Страница не найдена,admin,a4179e22-f654-43b1-ba8c-6cb8431c0a2d,role=admin url=https://127.0.0.1/static/assets/arrow.svg
+2025-11-14 22:33:52,ERROR,Страница не найдена,admin,a4179e22-f654-43b1-ba8c-6cb8431c0a2d,role=admin url=https://127.0.0.1/static/assets/mark.svg
+2025-11-14 22:33:52,ERROR,Страница не найдена,admin,a4179e22-f654-43b1-ba8c-6cb8431c0a2d,role=admin url=https://127.0.0.1/static/assets/check-mark.svg
+2025-11-14 22:34:15,ERROR,Страница не найдена,admin,a4179e22-f654-43b1-ba8c-6cb8431c0a2d,role=admin url=https://127.0.0.1/welcome/register
+2025-11-14 22:34:32,INFO,Открыта форма регистрации,admin,a4179e22-f654-43b1-ba8c-6cb8431c0a2d,role=admin
+2025-11-14 22:36:08,INFO,Открыта страница входа,-,-,-
+2025-11-14 22:36:18,INFO,Успешный вход,admin,d580521f-f29c-46dc-9145-4f654eca3cb1,role=admin
+2025-11-14 22:36:18,INFO,Открыта страница приветствия,admin,d580521f-f29c-46dc-9145-4f654eca3cb1,role=admin
+2025-11-14 22:36:18,ERROR,Страница не найдена,admin,d580521f-f29c-46dc-9145-4f654eca3cb1,role=admin url=https://127.0.0.1/static/main.css
+2025-11-14 22:36:18,ERROR,Страница не найдена,admin,d580521f-f29c-46dc-9145-4f654eca3cb1,role=admin url=https://127.0.0.1/welcome/nan
+2025-11-14 22:36:20,INFO,Выход из системы,admin,d580521f-f29c-46dc-9145-4f654eca3cb1,role=admin
+2025-11-14 22:36:20,INFO,Открыта форма входа,-,-,-
+2025-11-14 22:36:28,INFO,Успешный вход,admin,105cdc02-2ddb-420e-bf99-41789ee4b2be,role=admin
+2025-11-14 22:36:28,INFO,Открыта страница приветствия,admin,105cdc02-2ddb-420e-bf99-41789ee4b2be,role=admin
+2025-11-14 22:36:28,ERROR,Страница не найдена,admin,105cdc02-2ddb-420e-bf99-41789ee4b2be,role=admin url=https://127.0.0.1/static/main.css
+2025-11-14 22:36:28,ERROR,Страница не найдена,admin,105cdc02-2ddb-420e-bf99-41789ee4b2be,role=admin url=https://127.0.0.1/welcome/nan
+2025-11-14 22:39:42,INFO,Открыта страница входа,-,-,-
+2025-11-14 22:40:20,INFO,Успешный вход,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer
+2025-11-14 22:40:20,INFO,Открыта страница приветствия,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer
+2025-11-14 22:40:20,ERROR,Страница не найдена,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer url=https://127.0.0.1/static/main.css
+2025-11-14 22:40:20,ERROR,Страница не найдена,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer url=https://127.0.0.1/welcome/nan
+2025-11-14 22:40:22,INFO,Открыта главная страница,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer
+2025-11-14 22:40:23,ERROR,Страница не найдена,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer url=https://127.0.0.1/static/assets/mark.svg
+2025-11-14 22:40:23,ERROR,Страница не найдена,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer url=https://127.0.0.1/static/assets/check-mark.svg
+2025-11-14 22:40:23,ERROR,Страница не найдена,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer url=https://127.0.0.1/static/assets/arrow.svg
+2025-11-14 22:40:55,ERROR,Доступ запрещён,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer url=https://127.0.0.1/register
+2025-11-14 22:41:23,INFO,Открыта главная страница,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer
+2025-11-14 22:41:23,ERROR,Страница не найдена,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer url=https://127.0.0.1/static/assets/mark.svg
+2025-11-14 22:41:23,ERROR,Страница не найдена,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer url=https://127.0.0.1/static/assets/check-mark.svg
+2025-11-14 22:41:23,ERROR,Страница не найдена,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer url=https://127.0.0.1/static/assets/arrow.svg
+2025-11-14 22:41:25,INFO,Открыта страница приветствия,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer
+2025-11-14 22:41:25,ERROR,Страница не найдена,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer url=https://127.0.0.1/static/main.css
+2025-11-14 22:41:25,ERROR,Страница не найдена,Schaba,0ce07f36-917c-4182-bc55-b161909a8978,role=useer url=https://127.0.0.1/welcome/nan
